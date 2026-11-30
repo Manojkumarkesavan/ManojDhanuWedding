@@ -2,7 +2,6 @@ let gallerySequence = 0;
 const instances = new WeakMap();
 const orientations = new Set(['portrait', 'landscape', 'square']);
 const svgPaths = {
-  leaf: 'M20 4C12 2 3 6 4 14c1 7 11 8 15 1 2-4 1-8 1-11ZM4 21 16 9',
   camera: 'M14 4h-4L8 7H3v13h18V7h-5ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
   expand: 'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5',
   close: 'm6 6 12 12M6 18 18 6',
@@ -116,7 +115,9 @@ export function initGallery(root, config, assetUrl) {
   const header = element('header', 'gallery-header');
   header.dataset.galleryReveal = '';
   const ornament = element('span', 'gallery-ornament');
-  ornament.append(icon('leaf'));
+  const evilEye = element('span', 'gallery-evil-eye', '🧿');
+  evilEye.setAttribute('aria-hidden', 'true');
+  ornament.append(evilEye);
   const heading = element('h2', '', config.heading ?? 'Moments Before Forever');
   heading.id = `${prefix}-heading`;
   header.append(

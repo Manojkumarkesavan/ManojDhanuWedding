@@ -89,6 +89,7 @@ h1 em { display: block; margin: 7px 0; color: #b68b53; font-family: var(--font-s
 .flourish { display: flex; align-items: center; justify-content: center; gap: 12px; color: #bd985b; font-size: 11px; margin: 20px auto; }
 .flourish span { width: 54px; height: 1px; background: linear-gradient(90deg, transparent, #c8a772); }
 .flourish span:last-child { transform: rotate(180deg); }
+.flourish .evil-eye-emoji { margin: 0; font-size: 22px; font-weight: 400; line-height: 1; }
 .primary-button, .outline-button { display: inline-flex; align-items: center; justify-content: center; gap: 13px; min-height: 50px; padding: 0 25px; border: 1px solid #174f4c; background: #174f4c; color: #fff9ec; font-size: 11px; font-weight: 600; letter-spacing: .09em; cursor: pointer; transition: background .25s, color .25s; }
 .primary-button:hover { background: #29665e; }
 .outline-button { background: transparent; color: #174f4c; }

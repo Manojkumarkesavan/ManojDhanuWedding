@@ -144,7 +144,7 @@ All three are licensed under the SIL Open Font License, and their licence files 
 
 Every section is at least one full screen tall, so the navigation links, "Join Our Journey" and "Scroll to explore" land on exactly one scene. Sections with more content, such as Save the Date on most devices, grow taller and scroll on. Portrait layouts switch to dedicated mobile SVG compositions; the narrowest screens stack the event dates. Navigation and the photo viewer account for short viewports, touch controls and safe areas. Optional character artwork occupies its own layout space rather than covering the text.
 
-On load, a layered envelope invitation opens with a slow flap-and-card reveal when tapped; guests can skip the intro or press Escape. The page remains available if JavaScript or native dialog support is unavailable.
+On load, a layered envelope invitation opens with a slow flap-and-card reveal when tapped; the same classic evil-eye emoji decorates every invitation screen divider, including the gallery header, but not the envelope seal. Guests can skip the intro or press Escape. The page remains available if JavaScript or native dialog support is unavailable.
 
 GSAP respects `prefers-reduced-motion`, with a readable static layout if animation libraries are unavailable. The motorcycle uses one scroll-linked timeline for its entrance, travel and fade-out; reduced-motion mode leaves it centered and visible. A single flattened motorcycle image cannot animate its wheels independently: separate wheel layers would be needed for that effect.
 

@@ -548,7 +548,7 @@ if (gallery.entries.length) {
 
 ### 8.10 Animation (GSAP; content is visible without it)
 
-On initialization, open the native `#invitation-intro` dialog. Its envelope button performs a slow, layered reveal: the wax seal releases, the flap opens, and the invitation card rises before the dialog fades away (about 3.8 seconds total). The Skip intro button or Escape closes it immediately. With reduced motion, opening closes immediately. If dialog support is unavailable, the dialog remains hidden and the page works normally.
+On initialization, open the native `#invitation-intro` dialog. Its envelope button performs a slow, layered reveal: the wax seal releases, the flap opens, and the invitation card rises before the dialog fades away (about 3.8 seconds total). The Skip intro button or Escape closes it immediately. With reduced motion, opening closes immediately. If dialog support is unavailable, the dialog remains hidden and the page works normally. Use the same decorative evil-eye emoji in each invitation screen divider and the gallery header, but never on the envelope seal.
 
 ```js
 if (window.gsap && window.ScrollTrigger) {
