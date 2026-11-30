@@ -217,6 +217,9 @@
   .gallery-lightbox__previous { left: 0.25rem; }
   .gallery-lightbox__next { right: 0.25rem; }
 }
+@media (max-width: 380px) {
+  .gallery-header .gallery-eyebrow { max-width: calc(100% - 6rem); margin-inline: auto; }
+}
 @media (prefers-reduced-motion: reduce) {
   .wedding-gallery *,
   .gallery-lightbox * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

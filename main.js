@@ -161,15 +161,6 @@ function startHeartShower() {
     shower.append(heart);
   }
   document.body.append(shower);
-  const stopAtPageEnd = () => {
-    if (window.scrollY + window.innerHeight < document.documentElement.scrollHeight - 2) return;
-    shower.remove();
-    window.removeEventListener('scroll', stopAtPageEnd);
-    window.removeEventListener('resize', stopAtPageEnd);
-  };
-  window.addEventListener('scroll', stopAtPageEnd, { passive: true });
-  window.addEventListener('resize', stopAtPageEnd, { passive: true });
-  window.requestAnimationFrame(stopAtPageEnd);
 }
 startHeartShower();
 
