@@ -18,7 +18,6 @@ for (const [key, event] of Object.entries({ reception: wedding.reception, muhurt
 }
 setText('[data-venue]', wedding.venue);
 setText('[data-locality]', wedding.locality);
-setText('[data-full-names]', `${wedding.groom} & ${wedding.bride}`);
 document.querySelector('[data-maps]').href = wedding.mapsUrl;
 
 let startWeddingMusic = () => {};

@@ -181,7 +181,6 @@ All asset paths are **relative to `assets/`**.
         <p class="eyebrow hero-reveal">A CELEBRATION OF LOVE</p>
         <p class="hero-intro hero-reveal">Together with our families,</p>
         <h1 class="hero-reveal"><span>Manoj</span><em>weds</em><span>Dhanushri</span></h1>
-        <p class="full-names hero-reveal" data-full-names></p>
         <div class="flourish" aria-hidden="true"><span></span>✦<span></span></div>
         <a class="primary-button hero-reveal" href="#save-the-date">Join Our Journey <span aria-hidden="true">→</span></a>
       </div>
@@ -317,7 +316,7 @@ Every scene (`.scene`) and the gallery is **at least one screen tall** (`min-hei
 - **Wash:** `.welcome-wash` is an absolute, very light vertical ivory gradient behind the content (`z-index: -1`).
 - **Content:** `.welcome-content` is `width: min(88%, 760px)`, centred.
 - **Headline:** h1 is `clamp(65px, 10vw, 144px)`, line-height .87, letter-spacing -.055em, teal. Each `<span>` is a block. `em` is Great Vibes .36em, gold `#b68b53`, `font-style: normal`, letter-spacing 0.
-- **Full names:** `.full-names` shows "K. Manojkumar & S. V. Dhanushri" (12px, letter-spacing .08em).
+- **Names and parents:** Show the groom's name, his parents, "weds", the bride's name, then her parents, with each parent line directly below that person's name.
 - **Birds:** `.birds` sits at `top: 20%; right: 16%`, width `clamp(72px, 8vw, 120px)`, colour `#4a7774`, opacity .7, with an 18s alternating drift keyframe.
 - **Shoreline shimmer:** `.shoreline` is two 1px glowing lines (`box-shadow: 0 0 14px 4px #f8f6df`) running from `left: -10%` to `right: -10%`, animated 7s alternating with `translateX(±3%) scaleX`. Their `top` is `var(--shore-foam)` / `var(--shore-sea)`, computed by JS so they sit on the painted waterline. Never hard-code a percentage; it lands on the sand at other aspect ratios.
 - **Side note:** `.hero-side-note` uses vertical text (`writing-mode: vertical-rl; rotate(180deg)`) at `top: 50%; right: max(3%, safe-area)`. Style it 10px bold, `#2c5a53`, with an ivory text-shadow halo. Hide it at ≤900px. Keep it on the right, over open sky; on the left it overlaps the palm trunk.
@@ -453,7 +452,6 @@ const assetUrl = (path) => {
 Populate text with `textContent` only, never `innerHTML`:
 - `[data-reception-day|month|year|time]` and `[data-muhurtham-…]`
 - `[data-venue]` and `[data-locality]`
-- `[data-full-names]` = `${groom} & ${bride}`
 - `[data-maps].href = wedding.mapsUrl`
 
 ### 8.3 Shape-aware scene art (critical)
