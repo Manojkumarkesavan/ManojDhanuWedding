@@ -117,7 +117,7 @@ export function initGallery(root, config, assetUrl) {
   const ornament = element('span', 'gallery-ornament');
   const evilEye = element('span', 'gallery-evil-eye', '🧿');
   evilEye.setAttribute('aria-hidden', 'true');
-  ornament.append(evilEye);
+  //ornament.append(evilEye);
   const heading = element('h2', '', config.heading ?? 'Moments Before Forever');
   heading.id = `${prefix}-heading`;
   header.append(
